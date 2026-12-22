@@ -93,7 +93,15 @@ Read the [privacy policy](https://spider-stack-beige.vercel.app/keypair/privacy-
 
 ## Source and development
 
-KeyPair is written in Kotlin. The USB helper is in snap.sh. The source package contains the Android manifest, resources, Gradle files and a Windows build script. Open the Android project in Android Studio for editing. The supplied build.ps1 uses the local Android Studio Kotlin compiler, Java runtime, Android SDK platform 37 and Build Tools 36.0.0 to produce a debug-signed APK.
+KeyPair is written in Kotlin. The USB helper is in snap.sh. The [KeyPair-Source](KeyPair-Source/) directory contains the Android manifest, Kotlin files, resources, Gradle configuration, and the Windows build script. GitHub automatically includes this directory in its source archives for commits and release tags containing the source. Extract the entire archive and open `KeyPair-Source` in Android Studio to edit or build the app. The project uses Android SDK Platform 36 and Android Gradle Plugin 9.0.1.
+
+For the standalone Windows build, install Android Studio, Android SDK Platform 36 and Build Tools 36.0.0, then run from the repository root:
+
+```powershell
+.\KeyPair-Source\build.ps1
+```
+
+The script builds and verifies a debug-signed APK at `KeyPair-Source/build/manual/KeyPair.apk`. Generated files and the local signing key are excluded from Git.
 
 The source is available for inspection. Redistribution and modification rights depend on the license selected by the project maintainer.
 

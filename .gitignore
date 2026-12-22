@@ -1,0 +1,9 @@
+# Android Studio and Gradle local files
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+*.apk
+*.jks
+*.keystore

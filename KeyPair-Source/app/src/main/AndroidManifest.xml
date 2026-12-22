@@ -1,0 +1,15 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+ <uses-permission android:name="android.permission.CAMERA"/>
+ <uses-feature android:name="android.hardware.camera" android:required="false"/>
+ <uses-feature android:name="android.hardware.camera.flash" android:required="false"/>
+ <queries><package android:name="com.google.android.gms"/><package android:name="com.coloros.baseocrscanner"/><intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent></queries>
+ <application android:enableOnBackInvokedCallback="false" android:label="KeyPair" android:icon="@drawable/icon" android:allowBackup="false" android:theme="@android:style/Theme.DeviceDefault.DayNight">
+ <activity android:name=".Main" android:exported="true">
+ <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+ </activity>
+ <activity android:name=".Tool" android:permission="android.permission.DUMP" android:exported="true" android:excludeFromRecents="true" android:taskAffinity="local.snapkey.tools" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+ <provider android:name=".Bridge" android:authorities="local.snapkey.bridge" android:exported="true" android:permission="android.permission.DUMP"/>
+ </application>
+</manifest>
+
+
